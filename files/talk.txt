@@ -1,9 +1,9 @@
 Bio:
-Kenneth Shaw is a Ph.D. student in the Robotics Institute at Carnegie Mellon University advised by Prof. Deepak Pathak. He earned his Bachelor's degree in Electrical and Computer Engineering from Georgia Tech and is a recipient of the NSF Graduate Research Fellowship.
+Kenneth Shaw is an incoming Assistant Professor in the Department of Mechanical Science and Engineering at the University of Illinois Urbana-Champaign. He is currently affiliated with Amazon Frontier AI & Robotics (FAR), working with Prof. Jitendra Malik. He received his Ph.D. in Robotics from Carnegie Mellon University, where he was advised by Prof. Deepak Pathak, and his bachelor's degree in Computer Engineering from Georgia Tech. He is a recipient of the NSF Graduate Research Fellowship.
 
-His research focuses on dexterous robot hands, combining mechanical design with learning from human data techniques. He created multiple low-cost, highly dexterous LEAP Hand platforms that are open-source and accessible to the community.
+His research focuses on dexterous robot hands, combining mechanical design with techniques for learning from human data. He created multiple low-cost, highly dexterous LEAP Hand platforms that are open-source and accessible to the community.
 
-His work has been recognized as a Best Oral Paper Award Finalist at IEEE Humanoids 2023, on the cover of the IJRR RSS special issue, and as a Best Paper Award Finalist at the Scaling Robot Learning Workshop.  For further details, visit: https://www.kennyshaw.net
+His work was named a Best Oral Paper Award Finalist at IEEE Humanoids 2023, featured on the cover of the IJRR RSS special issue, and named a Best Paper Award Finalist at the Scaling Robot Learning Workshop. For further details, visit: https://www.kennyshaw.net
 
 Talk Abstract:
 
